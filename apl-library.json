@@ -1,20 +1,20 @@
 {
-  "name": "hidapi",
-  "package": "hidapi",
-  "version": "1.0.0",
-  "title": "مكتبة hidapi — مكتبة hid للغة APL للغة APL",
-  "description": "مكتبة hid للغة APL. كلمات عربية للغة APL تلف حزمة hid.",
-  "entry": "hidapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hidapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hidapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hidapi"
+ "name": "hidapi",
+ "package": "hidapi",
+ "version": "1.0.0",
+ "title": "مكتبة hidapi للغة APL",
+ "description": "مكتبة hid للغة APL. كلمات عربية للغة APL تلف حزمة hid.",
+ "entry": "hidapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hidapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hidapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hidapi"
 }
